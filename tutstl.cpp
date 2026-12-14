@@ -69,5 +69,18 @@ int main()
         cout << *it <<endl;
         it++;
     }
+
+    // COMPLETE THE VECTOR MEMBER FUNCTIONS AND ITERATOR IN CPP BY HELP OF CODEHELP IN 13 DEC 8:40PM  
+
+
+    //NEXT DAY WE LEARN
+// 2D vector 
+vector<vector <int>> vec2d(3 , vector<int>(4,0));
+int rows = vec2d.size();
+int cols = vec2d[0].size();
+cout << "rows: " << rows << endl;
+cout << "columns: " << cols << endl;
+
+
 }
 
