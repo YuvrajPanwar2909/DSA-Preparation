@@ -64,11 +64,11 @@ int main()
     // }
 
  
-    vector<int>::iterator it = first.begin();
-    while(it != first.end()){
-        cout << *it <<endl;
-        it++;
-    }
+    // vector<int>::iterator it = first.begin();
+    // while(it != first.end()){
+    //     cout << *it <<endl;
+    //     it++;
+    // }
 
     // COMPLETE THE VECTOR MEMBER FUNCTIONS AND ITERATOR IN CPP BY HELP OF CODEHELP IN 13 DEC 8:40PM  
 
